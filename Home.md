@@ -10,7 +10,7 @@ $$ ^2\Omega_{CA} =
  \left[
  \begin{array}{ccc}
    0 -\omega_z \omega_y\\
-   \omega_z 0 \-omega_x\\
+   \omega_z 0 -\omega_x\\
    -\omega_y \omega_x 0\\
  \end{array}
  \right]
