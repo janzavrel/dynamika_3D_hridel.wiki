@@ -2,5 +2,5 @@
 
 ## Cardan angles
 
-<math> \int_a^b{x^2}</math>
+$$ \int_a^b{x^2} $$
 
