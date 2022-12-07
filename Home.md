@@ -1,4 +1,4 @@
-# Dokumentace - 3D hridel, prostorova dynamika
+# Spatial body problem, direct dynamics of the body
 
 ## Cardan angles transform, the cosine matrix
 $$ S_{CA}=S_{\varphi_x}(\varphi_x) S_{\varphi_y}(\varphi_y) S_{\varphi_z}(\varphi_z) $$
