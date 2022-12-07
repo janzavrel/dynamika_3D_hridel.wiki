@@ -1,6 +1,6 @@
 # Dokumentace - 3D hridel, prostorova dynamika
 
-## Cardan angles transform
+## Cardan angles transform, the cosine matrix
 $$ S_{CA}=S_{\varphi_x}(\varphi_x) S_{\varphi_y}(\varphi_y) S_{\varphi_z}(\varphi_z) $$
 
 ## Matrix of angular velocities
