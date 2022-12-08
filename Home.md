@@ -43,7 +43,7 @@ $$ ^1\omega_z=\dot\varphi_y*sin(\varphi_x) + \varphi_zt*cos(\varphi_y)*cos(\varp
 
 ## Euler dynamic equations in system 2
 
-$$ I \alpha + \omega \cross \I \omega = M $$
+$$ I \alpha + \omega \times I \omega = M $$
 
 $$ I_x \alpha_x - D_{xz} \alpha_z - D_{xy} \alpha_y + \omega_x (D_{xy} \omega_z - D_{xz} \omega_y) - \omega_y (D_{yz} \omega_y + Iy \omega_z) + \omega_z (D_{yz} \omega_z + Iz \omega_y) = M_x $$
 
