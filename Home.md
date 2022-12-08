@@ -33,7 +33,7 @@ $$ ^2\alpha_z=\ddot\varphi_z + \ddot\varphi_x sin(\varphi_y) + \dot\varphi_x \do
 
 ## Cardan kinematic equations in system 1
 
-$$ ^1\Omega = S_{12} ^2\Omega S_{12}^{-1} = S_{12} ^2\Omega S_{12}^{T}$$
+$$ ^1\Omega = S_{CA} ^2\Omega S_{CA}^{-1} = S_{CA} ^2\Omega S_{CA}^{T}$$
 
 $$ ^1\omega_x=\dot\varphi_x + \varphi_zt*sin(\varphi_y) $$
 
