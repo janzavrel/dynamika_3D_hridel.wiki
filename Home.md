@@ -16,11 +16,11 @@ $$ ^2\Omega_{CA} =
  \right]
 $$
 
-$$ ^2\omega_x=\dot\varphi_y*sin(\varphi_z) + \dot\varphi_x*cos(\varphi_y)*cos(\varphi_z) $$
+$$ ^2\omega_x=\dot\varphi_y sin(\varphi_z) + \dot\varphi_x cos(\varphi_y) cos(\varphi_z) $$
 
-$$ ^2\omega_y=\dot\varphi_y*cos(\varphi_z) - \dot\varphi_x*cos(\varphi_y)*sin(\varphi_z) $$
+$$ ^2\omega_y=\dot\varphi_y cos(\varphi_z) - \dot\varphi_x cos(\varphi_y) sin(\varphi_z) $$
 
-$$ ^2\omega_z=\dot\varphi_z + \dot\varphi_x*sin(\varphi_y) $$
+$$ ^2\omega_z=\dot\varphi_z + \dot\varphi_x sin(\varphi_y) $$
 
 
 
