@@ -24,6 +24,13 @@ $$ ^2\omega_y=\dot\varphi_y cos(\varphi_z) - \dot\varphi_x cos(\varphi_y) sin(\v
 
 $$ ^2\omega_z=\dot\varphi_z + \dot\varphi_x sin(\varphi_y) $$
 
+$$ ^2\alpha_x=\ddot\varphi_y sin(\varphi_z) + \ddot\varphi_x cos(\varphi_y) cos(\varphi_z) + \dot\varphi_y \dot\varphi_z cos(\varphi_z) - \dot\varphi_x \dot\varphi_y cos(\varphi_z) sin(\varphi_y) - \dot\varphi_x \dot\varphi_z cos(\varphi_y) sin(\varphi_z) $$
+
+$$ ^2\alpha_y=\ddot\varphi_y cos(\varphi_z) - \dot\varphi_y \dot\varphi_z sin(\varphi_z) - \ddot\varphi_x cos(\varphi_y) sin(\varphi_z) - \dot\varphi_x \dot\varphi_z cos(\varphi_y) cos(\varphi_z) + \dot\varphi_x \dot\varphi_y sin(\varphi_y) sin(\varphi_z) $$
+
+$$ ^2\alpha_z=\ddot\varphi_z + \ddot\varphi_x sin(\varphi_y) + \dot\varphi_x \dot\varphi_y cos(\varphi_y) $$
+
+
 ## Cardan kinematic equations in system 1
 
 $$ ^1\Omega = S_{12} ^2\Omega S_{12}^{-1} = S_{12} ^2\Omega S_{12}^{T}$$
@@ -33,4 +40,13 @@ $$ ^1\omega_x=\dot\varphi_x + \varphi_zt*sin(\varphi_y) $$
 $$ ^1\omega_y=\dot\varphi_y*cos(\varphi_x) - \varphi_zt*cos(\varphi_y)*sin(\varphi_x) $$
 
 $$ ^1\omega_z=\dot\varphi_y*sin(\varphi_x) + \varphi_zt*cos(\varphi_y)*cos(\varphi_x) $$
+
+## Euler dynamic equations in system 2
+
+$$ I_x \alpha_x - D_{xz} \alpha_z - D_{xy} \alpha_y + \omega_x (D_{xy} \omega_z - D_{xz} \omega_y) - \omega_y (D_{yz} \omega_y + Iy \omega_z) + \omega_z (D_{yz} \omega_z + Iz \omega_y) $$
+
+$$ I_y \alpha_y - D_{yz} \alpha_z - D_{xy} \alpha_x - \omega_y (D_{xy} \omega_z - D_{yz} \omega_x) + \omega_x (D_{xz} \omega_x + Ix \omega_z) - \omega_z (D_{xz} \omega_z + Iz \omega_x) $$
+
+$$ I_z \alpha_z - D_{yz} \alpha_y - D_{xz} \alpha_x + \omega_z (D_{xz} \omega_y - D_{yz} \omega_x) - \omega_x (D_{xy} \omega_x + Ix \omega_y) + \omega_y (D_{xy} \omega_y + Iy \omega_x) $$
+
 
