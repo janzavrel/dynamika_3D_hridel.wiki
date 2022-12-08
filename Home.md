@@ -16,12 +16,21 @@ $$ ^2\Omega_{CA} =
  \right]
 $$
 
+## Cardan kinematic equations in system 2
+
 $$ ^2\omega_x=\dot\varphi_y sin(\varphi_z) + \dot\varphi_x cos(\varphi_y) cos(\varphi_z) $$
 
 $$ ^2\omega_y=\dot\varphi_y cos(\varphi_z) - \dot\varphi_x cos(\varphi_y) sin(\varphi_z) $$
 
 $$ ^2\omega_z=\dot\varphi_z + \dot\varphi_x sin(\varphi_y) $$
 
+## Cardan kinematic equations in system 1
 
+$$ ^1\Omega = S_{12} ^2\Omega S_{12}^{-1} = S_{12} ^2\Omega S_{12}^{T}$$
 
+$$ ^1\omega_x=\dot\varphi_x + \varphi_zt*sin(\varphi_y) $$
+
+$$ ^1\omega_y=\dot\varphi_y*cos(\varphi_x) - \varphi_zt*cos(\varphi_y)*sin(\varphi_x) $$
+
+$$ ^1\omega_z=\dot\varphi_y*sin(\varphi_x) + \varphi_zt*cos(\varphi_y)*cos(\varphi_x) $$
 
