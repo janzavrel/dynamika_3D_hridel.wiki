@@ -37,9 +37,9 @@ $$ ^1\Omega = S_{CA} ^2\Omega S_{CA}^{-1} = S_{CA} ^2\Omega S_{CA}^{T}$$
 
 $$ ^1\omega_x=\dot\varphi_x + \dot\varphi_z sin(\varphi_y) $$
 
-$$ ^1\omega_y=\dot\varphi_y cos(\varphi_x) - \varphi_zt cos(\varphi_y) sin(\varphi_x) $$
+$$ ^1\omega_y=\dot\varphi_y cos(\varphi_x) - \dot\varphi_z cos(\varphi_y) sin(\varphi_x) $$
 
-$$ ^1\omega_z=\dot\varphi_y sin(\varphi_x) + \varphi_zt cos(\varphi_y) cos(\varphi_x) $$
+$$ ^1\omega_z=\dot\varphi_y sin(\varphi_x) + \dot\varphi_z cos(\varphi_y) cos(\varphi_x) $$
 
 ## Euler dynamic equations (with Cardan angles) in system 2
 
