@@ -33,7 +33,7 @@ $$ ^2\alpha_z=\ddot\varphi_z + \ddot\varphi_x sin(\varphi_y) + \dot\varphi_x \do
 
 ## Cardan kinematic equations in system 1
 
-$$ ^1\Omega = S_{CA} ^2\Omega S_{CA}^{-1} = S_{CA} ^2\Omega S_{CA}^{T}$$
+$$ ^1\Omega = S_{CA} {^2\Omega} S_{CA}^{-1} = S_{CA} {^2\Omega} S_{CA}^{T}$$
 
 $$ ^1\omega_x=\dot\varphi_x + \dot\varphi_z sin(\varphi_y) $$
 
@@ -45,11 +45,11 @@ $$ ^1\omega_z=\dot\varphi_y sin(\varphi_x) + \dot\varphi_z cos(\varphi_y) cos(\v
 
 $$ ^2I ^2\alpha + ^2\omega \times ^2I ^2\omega = ^2M $$
 
-$$ I_x \alpha_x - D_{xz} \alpha_z - D_{xy} \alpha_y + \omega_x (D_{xy} \omega_z - D_{xz} \omega_y) - \omega_y (D_{yz} \omega_y + Iy \omega_z) + \omega_z (D_{yz} \omega_z + Iz \omega_y) = M_x $$
+$$ I_x \alpha_x - D_{xz} \alpha_z - D_{xy} \alpha_y + \omega_x (D_{xy} \omega_z - D_{xz} \omega_y) - \omega_y (D_{yz} \omega_y + I_y \omega_z) + \omega_z (D_{yz} \omega_z + I_z \omega_y) = M_x $$
 
-$$ I_y \alpha_y - D_{yz} \alpha_z - D_{xy} \alpha_x - \omega_y (D_{xy} \omega_z - D_{yz} \omega_x) + \omega_x (D_{xz} \omega_x + Ix \omega_z) - \omega_z (D_{xz} \omega_z + Iz \omega_x) = M_y $$
+$$ I_y \alpha_y - D_{yz} \alpha_z - D_{xy} \alpha_x - \omega_y (D_{xy} \omega_z - D_{yz} \omega_x) + \omega_x (D_{xz} \omega_x + I_x \omega_z) - \omega_z (D_{xz} \omega_z + I_z \omega_x) = M_y $$
 
-$$ I_z \alpha_z - D_{yz} \alpha_y - D_{xz} \alpha_x + \omega_z (D_{xz} \omega_y - D_{yz} \omega_x) - \omega_x (D_{xy} \omega_x + Ix \omega_y) + \omega_y (D_{xy} \omega_y + Iy \omega_x) = M_z$$
+$$ I_z \alpha_z - D_{yz} \alpha_y - D_{xz} \alpha_x + \omega_z (D_{xz} \omega_y - D_{yz} \omega_x) - \omega_x (D_{xy} \omega_x + I_x \omega_y) + \omega_y (D_{xy} \omega_y + I_y \omega_x) = M_z$$
 
 
 ## Computation scheme of simulation of direct dynamics
