@@ -35,15 +35,15 @@ $$ ^2\alpha_z=\ddot\varphi_z + \ddot\varphi_x sin(\varphi_y) + \dot\varphi_x \do
 
 $$ ^1\Omega = S_{CA} ^2\Omega S_{CA}^{-1} = S_{CA} ^2\Omega S_{CA}^{T}$$
 
-$$ ^1\omega_x=\dot\varphi_x + \varphi_zt*sin(\varphi_y) $$
+$$ ^1\omega_x=\dot\varphi_x + \dot\varphi_z sin(\varphi_y) $$
 
-$$ ^1\omega_y=\dot\varphi_y cos(\varphi_x) - \varphi_zt cos(\varphi_y)*sin(\varphi_x) $$
+$$ ^1\omega_y=\dot\varphi_y cos(\varphi_x) - \varphi_zt cos(\varphi_y) sin(\varphi_x) $$
 
-$$ ^1\omega_z=\dot\varphi_y sin(\varphi_x) + \varphi_zt cos(\varphi_y)*cos(\varphi_x) $$
+$$ ^1\omega_z=\dot\varphi_y sin(\varphi_x) + \varphi_zt cos(\varphi_y) cos(\varphi_x) $$
 
-## Euler dynamic equations in system 2
+## Euler dynamic equations (with Cardan angles) in system 2
 
-$$ I \alpha + \omega \times I \omega = M $$
+$$ ^2I ^2\alpha + ^2\omega \times ^2I ^2\omega = ^2M $$
 
 $$ I_x \alpha_x - D_{xz} \alpha_z - D_{xy} \alpha_y + \omega_x (D_{xy} \omega_z - D_{xz} \omega_y) - \omega_y (D_{yz} \omega_y + Iy \omega_z) + \omega_z (D_{yz} \omega_z + Iz \omega_y) = M_x $$
 
