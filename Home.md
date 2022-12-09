@@ -67,6 +67,27 @@ c) Do the time integration of angular accelerations
 $$ \omega = \int\alpha dt $$
 
 d) Do the time integration of cardan kinematics equations
+$$
+ \left[
+ \begin{array}{ccc}
+   \dot\varphi_x\\
+   \dot\varphi_y\\
+   \dot\varphi_z\\
+ \end{array}
+ \right]
+ =
+ \left[
+ \begin{array}{ccc}
+ 1 &0 &\sin\varphi_y\\
+ 0 &\cos\varphi_x &-\cos\varphi_y\sin\varphi_x\\
+ 0 &\sin\varphi_x &\cos\varphi_y\cos\varphi_x\\
+ \end{array}
+ \right]^{-1}
+$$ 
+
+
+
+
 
 
 
