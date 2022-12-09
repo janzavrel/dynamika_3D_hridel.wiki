@@ -81,7 +81,14 @@ $$ \left[
  0 &\cos\varphi_x &-\cos\varphi_y\sin\varphi_x\\
  0 &\sin\varphi_x &\cos\varphi_y\cos\varphi_x\\
  \end{array}
- \right]^{-1} $$ 
+ \right]^{-1} 
+ \left[
+ \begin{array}{ccc}
+   \omega_x\\
+   \omega_y\\
+   \omega_z\\
+ \end{array}
+ \right]$$ 
 
 
 
