@@ -51,9 +51,16 @@ $$ I_y \alpha_y - D_{yz} \alpha_z - D_{xy} \alpha_x - \omega_y (D_{xy} \omega_z 
 
 $$ I_z \alpha_z - D_{yz} \alpha_y - D_{xz} \alpha_x + \omega_z (D_{xz} \omega_y - D_{yz} \omega_x) - \omega_x (D_{xy} \omega_x + Ix \omega_y) + \omega_y (D_{xy} \omega_y + Iy \omega_x) = M_z$$
 
+
 ## Computation scheme of simulation of direct dynamics
 
-$$ ^2\alpha = ^2I^{-1}(^2M - ^2\omega \times ^2I ^2\omega) $$
+a) $$ ^2\alpha = ^2I^{-1}(^2M - ^2\omega \times ^2I ^2\omega) $$
+
+b) Transform the angular acceleration vector into the physical coordinates of system 1 $$ \alpha = ^1\alpha = S_{CA} ^2\alpha $$
+
+c) Do the time integration of angular accelerations $$ \omega = \int\alpha $$
+
+d) Do the time integration of cardan kinematics equations
 
 
 
