@@ -67,6 +67,7 @@ c) Do the time integration of angular accelerations
 $$ \omega = \int\alpha dt $$
 
 d) Do the time integration of cardan kinematics equations
+
 $$
  \left[
  \begin{array}{ccc}
