@@ -66,7 +66,7 @@ c) Do the time integration of angular accelerations in system 1
 
 $$ \omega = \int\alpha dt $$
 
-d) Do the time integration of cardan kinematics equations
+d) Do the time integration of cardan kinematic equations
 
 $$ \left[
  \begin{array}{ccc}
