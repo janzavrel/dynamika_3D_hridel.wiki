@@ -60,11 +60,11 @@ $$ ^2\alpha = ^2I^{-1}(^2M - ^2\omega \times ^2I ^2\omega) $$
 
 b) Transform the angular acceleration vector into the physical coordinates of system 1 
 
-$$ \alpha = ^1\alpha = S_{CA} ^2\alpha $$
+$$ \alpha = ^1\alpha = S_{CA} {^2\alpha} $$
 
 c) Do the time integration of angular accelerations 
 
-$$ \omega = \int\alpha $$
+$$ \omega = \int\alpha dt $$
 
 d) Do the time integration of cardan kinematics equations
 
