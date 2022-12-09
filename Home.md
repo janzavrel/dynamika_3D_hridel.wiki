@@ -41,7 +41,7 @@ $$ ^1\omega_y=\dot\varphi_y cos(\varphi_x) - \dot\varphi_z cos(\varphi_y) sin(\v
 
 $$ ^1\omega_z=\dot\varphi_y sin(\varphi_x) + \dot\varphi_z cos(\varphi_y) cos(\varphi_x) $$
 
-## Euler dynamic equations (with Cardan angles) in system 2
+## Euler dynamic equations in system 2
 
 $$ ^2I ^2\alpha + ^2\omega \times ^2I ^2\omega = ^2M $$
 
@@ -50,5 +50,10 @@ $$ I_x \alpha_x - D_{xz} \alpha_z - D_{xy} \alpha_y + \omega_x (D_{xy} \omega_z 
 $$ I_y \alpha_y - D_{yz} \alpha_z - D_{xy} \alpha_x - \omega_y (D_{xy} \omega_z - D_{yz} \omega_x) + \omega_x (D_{xz} \omega_x + Ix \omega_z) - \omega_z (D_{xz} \omega_z + Iz \omega_x) = M_y $$
 
 $$ I_z \alpha_z - D_{yz} \alpha_y - D_{xz} \alpha_x + \omega_z (D_{xz} \omega_y - D_{yz} \omega_x) - \omega_x (D_{xy} \omega_x + Ix \omega_y) + \omega_y (D_{xy} \omega_y + Iy \omega_x) = M_z$$
+
+## Computation scheme of simulation of direct dynamics
+
+$$ ^2\alpha = ^2I^{-1}(^2M - ^2\omega \times ^2I ^2\omega) $$
+
 
 
