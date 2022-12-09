@@ -74,8 +74,7 @@ $$ \left[
    \dot\varphi_y\\
    \dot\varphi_z\\
  \end{array}
- \right]
- =
+ \right] =
  \left[
  \begin{array}{ccc}
  1 &0 &\sin\varphi_y\\
