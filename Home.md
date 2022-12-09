@@ -62,7 +62,7 @@ b) Transform the angular acceleration vector into the physical coordinates of sy
 
 $$ \alpha = ^1\alpha = S_{CA} {^2\alpha} $$
 
-c) Do the time integration of angular accelerations 
+c) Do the time integration of angular accelerations in system 1
 
 $$ \omega = \int\alpha dt $$
 
